@@ -1,0 +1,1 @@
+Both of the links provided give information about the use of Github and VS Code and how to use them to their full potential. These topics relate to this course by allowing us to practice typing in code. The use and practice that we do for assignments and in class will prepare us for real world usage and familiarity with different coding programs. 
