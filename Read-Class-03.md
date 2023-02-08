@@ -1,0 +1,3 @@
+# The Role of the Help Desk
+
+This topic is important because this is where a lot of tech jobs start off as. It provides fast learning and many problems to resolve and gain experience from. The article goes over how the help desk is the face of the tech department and which hard and soft skills are needed. I think that this reading provides good insight on how the ideal mind of a technical professional should work. 
