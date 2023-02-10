@@ -1,0 +1,1 @@
+The Comptia Troubleshooting methodology reminded me exactly of when I was taught the the scientific method in grade school. They pretty much mirror each other. This plays a vital part in solving computer problems and can save a lot of time. This also relates to our help desk labs by guiding us to formulate and execute a plan to resolve the issue. 
